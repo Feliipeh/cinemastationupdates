@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "file": "update.gz",
-  "sha256": "12cb47f79587d0a6e7b756d25f7273bc3d08c6d48302227ebbe35715f4d9a6e0",
-  "notes": "Vídeos não suportados: tocar no VLC/mpv/MPC com um clique, diagnóstico no log.txt e chave de compatibilidade de HEVC",
+  "sha256": "8634e00e2911979afce1ddfe8919775a9aa2722543ad79aa5d33a45729de386a",
+  "notes": "Tocar no player do PC: instala o VLC com um clique (winget), não abre mais o Reprodutor Multimídia, botão Copiar diagnóstico e aviso mais claro",
   "minShell": 1
 }
