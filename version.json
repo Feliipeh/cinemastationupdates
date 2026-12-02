@@ -1,7 +1,7 @@
 {
-  "version": "1.5.1",
+  "version": "1.5.2",
   "file": "update.gz",
-  "sha256": "7427108af9839c21896002bc1ec5230f5b073c22aef14ae6a271c7c42f765de5",
-  "notes": "Conversor: usa identidade de navegador e Referer (fontes que recusam o ffmpeg), mostra o motivo exato quando falha e inclui o teste do endereço no diagnóstico",
+  "sha256": "315b8d9e8b251ac01d6a114dc225f1652840f62b4ec773e5ff939cf789fe18a8",
+  "notes": "Conversor: quando o ffmpeg não consegue conectar (tempo esgotado, firewall, DNS), busca o vídeo pela rede do app e entrega ao ffmpeg; mensagens de rede em português com dicas",
   "minShell": 1
 }
