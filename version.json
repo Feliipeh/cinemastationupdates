@@ -1,7 +1,7 @@
 {
-  "version": "1.5.2",
+  "version": "1.6.0",
   "file": "update.gz",
-  "sha256": "315b8d9e8b251ac01d6a114dc225f1652840f62b4ec773e5ff939cf789fe18a8",
-  "notes": "Conversor: quando o ffmpeg não consegue conectar (tempo esgotado, firewall, DNS), busca o vídeo pela rede do app e entrega ao ffmpeg; mensagens de rede em português com dicas",
+  "sha256": "6524d1f41df464cdfe452151848753ef736042b79455ac5de13ad12a8a81d8ba",
+  "notes": "Player mpv dentro do app (baixa sozinho na primeira vez), com continuar de onde parou e proximo episodio",
   "minShell": 1
 }
