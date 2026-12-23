@@ -1,7 +1,7 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "file": "update.gz",
-  "sha256": "6524d1f41df464cdfe452151848753ef736042b79455ac5de13ad12a8a81d8ba",
-  "notes": "Player mpv dentro do app (baixa sozinho na primeira vez), com continuar de onde parou e proximo episodio",
+  "sha256": "0bbfe51d0a7c1b6de479b2200eb0cbee6e4395ccdb1eaa57904aa423eec6793f",
+  "notes": "Busca e testa as fontes sozinho, 1080p primeiro, e troca se cair",
   "minShell": 1
 }
