@@ -1,7 +1,7 @@
 {
-  "version": "1.7.2",
+  "version": "1.8.0",
   "file": "update.gz",
-  "sha256": "a80c2bbf76f322baab6e273f5dadced618feaf3215fea0e3b562ee5e5a176b44",
-  "notes": "Corrige a tela preta no player",
+  "sha256": "8e64bbc51807fce073163ac74e43ec5df7a3e13a5f21d337cfa59f37cd12dd42",
+  "notes": "Player novo: volume, legendas, audio e visual limpo",
   "minShell": 1
 }
