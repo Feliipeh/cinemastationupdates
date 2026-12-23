@@ -1,7 +1,7 @@
 {
-  "version": "1.7.1",
+  "version": "1.7.2",
   "file": "update.gz",
-  "sha256": "d48339ff61a6f5bde1666ee981906f67b2ccce1f221b16e263484febbf83b982",
+  "sha256": "a80c2bbf76f322baab6e273f5dadced618feaf3215fea0e3b562ee5e5a176b44",
   "notes": "Corrige a tela preta no player",
   "minShell": 1
 }
