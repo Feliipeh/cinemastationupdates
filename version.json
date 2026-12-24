@@ -1,7 +1,7 @@
 {
-  "version": "1.16.0",
+  "version": "1.17.0",
   "file": "update.gz",
-  "sha256": "c8f4ff7e1ea33ddd00ec73781330eeff77fa6d2057af336d40dfcc3f223e45e7",
-  "notes": "Arraste as fileiras com o mouse",
+  "sha256": "e65f4d72a53b7531ba5bb2d0871d0886ba0ad80eadad799cc49b25759f15a15e",
+  "notes": "Ícone na aba de IA",
   "minShell": 1
 }
