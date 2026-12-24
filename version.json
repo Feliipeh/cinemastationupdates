@@ -1,7 +1,7 @@
 {
-  "version": "1.11.0",
+  "version": "1.12.0",
   "file": "update.gz",
-  "sha256": "6cac24987ced60a5da2e1bd65641dae0a2aeca2a1f0c173c542def887b786140",
-  "notes": "Clique em atores e diretores para ver outras obras",
+  "sha256": "2d2f50da12ecfd5882199bfd1be5c2625c4ac3caeece82f618f2a8350b29a09a",
+  "notes": "Nova aba: peça recomendações à IA",
   "minShell": 1
 }
