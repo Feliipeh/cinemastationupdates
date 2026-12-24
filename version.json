@@ -1,7 +1,7 @@
 {
-  "version": "1.13.0",
+  "version": "1.14.0",
   "file": "update.gz",
-  "sha256": "049badd60200266b4b442c16ed5baa97771ad02ddefe52ae858cd86dda559eb6",
-  "notes": "IA mais rápida, 10 sugestões por vez",
+  "sha256": "9c309fd06224f5d8cb14d2e207ec8df1d6748b29a9f878ed001814a79fe1b574",
+  "notes": "Sagas na página inicial",
   "minShell": 1
 }
