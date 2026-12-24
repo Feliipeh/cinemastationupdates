@@ -1,7 +1,7 @@
 {
-  "version": "1.11.0",
+  "version": "1.18.0",
   "file": "update.gz",
-  "sha256": "a3f33ab5ec1fdf92c7224b2422c30d3063bcd25f7fde41f59ecacd917a1b79e0",
-  "notes": "Botoes do cartao redesenhados; mais sagas",
+  "sha256": "338c0b86f5968bc643ce70908eb638352e1034d388daf4ccadd0842d17d6ac76",
+  "notes": "Botoes do cartao redesenhados",
   "minShell": 1
 }
