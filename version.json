@@ -1,7 +1,7 @@
 {
-  "version": "1.15.0",
+  "version": "1.16.0",
   "file": "update.gz",
-  "sha256": "e2ad12b0529fcaf156c1650107aa9aa265e8865af2fa9cd84b7648428e8da704",
-  "notes": "Visual novo",
+  "sha256": "c8f4ff7e1ea33ddd00ec73781330eeff77fa6d2057af336d40dfcc3f223e45e7",
+  "notes": "Arraste as fileiras com o mouse",
   "minShell": 1
 }
