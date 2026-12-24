@@ -1,7 +1,7 @@
 {
-  "version": "1.17.0",
+  "version": "1.11.0",
   "file": "update.gz",
-  "sha256": "e65f4d72a53b7531ba5bb2d0871d0886ba0ad80eadad799cc49b25759f15a15e",
-  "notes": "Ícone na aba de IA",
+  "sha256": "a3f33ab5ec1fdf92c7224b2422c30d3063bcd25f7fde41f59ecacd917a1b79e0",
+  "notes": "Botoes do cartao redesenhados; mais sagas",
   "minShell": 1
 }
