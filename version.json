@@ -1,7 +1,7 @@
 {
-  "version": "1.9.0",
+  "version": "1.10.0",
   "file": "update.gz",
-  "sha256": "7f914a0bcf3c181f1de983da8817811f8bda80e6140ec58c2d21e4165d2804c8",
-  "notes": "Menu Qualidade e volume sem arrastar a janela",
+  "sha256": "92c78d7ef141d2a190dbee6f00ee18af1e4db58511b96042713739ab6abb57ba",
+  "notes": "Muito mais sagas, grupos e busca",
   "minShell": 1
 }
