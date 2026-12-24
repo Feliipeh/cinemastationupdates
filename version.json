@@ -1,7 +1,7 @@
 {
-  "version": "1.14.0",
+  "version": "1.15.0",
   "file": "update.gz",
-  "sha256": "9c309fd06224f5d8cb14d2e207ec8df1d6748b29a9f878ed001814a79fe1b574",
-  "notes": "Sagas na página inicial",
+  "sha256": "e2ad12b0529fcaf156c1650107aa9aa265e8865af2fa9cd84b7648428e8da704",
+  "notes": "Visual novo",
   "minShell": 1
 }
