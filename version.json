@@ -1,7 +1,7 @@
 {
-  "version": "1.22.0",
+  "version": "1.23.0",
   "file": "update.gz",
-  "sha256": "e3009171fafef953ebaecf4e679ffe0510cf8793905f58d538329caf57d16a84",
-  "notes": "Foto no perfil, player novo e fontes mais certeiras",
+  "sha256": "795362750d654fd3e9d30313fec19bb93f37026a5deca730df09417063e0621f",
+  "notes": "Player novo, episodios e proximo episodio",
   "minShell": 1
 }
