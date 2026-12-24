@@ -1,7 +1,7 @@
 {
-  "version": "1.19.0",
+  "version": "1.20.0",
   "file": "update.gz",
-  "sha256": "c7791d4d969f574f934b2d518d5346e1048b6bd314bd257a57b853cfa632962d",
-  "notes": "Botoes do cartao redesenhados",
+  "sha256": "849f03e4caf9c0a5d49112b3ad317768625d925f626b7b3ec31d7548a83ae8d0",
+  "notes": "Icones novos no player e botao de proporcao da imagem",
   "minShell": 1
 }
