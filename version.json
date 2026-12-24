@@ -1,7 +1,7 @@
 {
-  "version": "1.8.0",
+  "version": "1.9.0",
   "file": "update.gz",
-  "sha256": "8e64bbc51807fce073163ac74e43ec5df7a3e13a5f21d337cfa59f37cd12dd42",
-  "notes": "Player novo: volume, legendas, audio e visual limpo",
+  "sha256": "7f914a0bcf3c181f1de983da8817811f8bda80e6140ec58c2d21e4165d2804c8",
+  "notes": "Menu Qualidade e volume sem arrastar a janela",
   "minShell": 1
 }
