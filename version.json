@@ -1,7 +1,7 @@
 {
-  "version": "1.20.0",
+  "version": "1.21.0",
   "file": "update.gz",
-  "sha256": "849f03e4caf9c0a5d49112b3ad317768625d925f626b7b3ec31d7548a83ae8d0",
-  "notes": "Icones novos no player e botao de proporcao da imagem",
+  "sha256": "a10aa67e717e05e287295c1052dc008278aa740d7b96d80054b163abf6ca7fdd",
+  "notes": "Confere duracao e ano antes de abrir a fonte",
   "minShell": 1
 }
