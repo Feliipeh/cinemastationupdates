@@ -1,7 +1,7 @@
 {
-  "version": "1.10.0",
+  "version": "1.11.0",
   "file": "update.gz",
-  "sha256": "92c78d7ef141d2a190dbee6f00ee18af1e4db58511b96042713739ab6abb57ba",
-  "notes": "Muito mais sagas, grupos e busca",
+  "sha256": "6cac24987ced60a5da2e1bd65641dae0a2aeca2a1f0c173c542def887b786140",
+  "notes": "Clique em atores e diretores para ver outras obras",
   "minShell": 1
 }
