@@ -1,7 +1,7 @@
 {
-  "version": "1.21.0",
+  "version": "1.22.0",
   "file": "update.gz",
-  "sha256": "a10aa67e717e05e287295c1052dc008278aa740d7b96d80054b163abf6ca7fdd",
-  "notes": "Confere duracao e ano antes de abrir a fonte",
+  "sha256": "e3009171fafef953ebaecf4e679ffe0510cf8793905f58d538329caf57d16a84",
+  "notes": "Foto no perfil, player novo e fontes mais certeiras",
   "minShell": 1
 }
