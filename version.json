@@ -1,7 +1,7 @@
 {
-  "version": "1.18.0",
+  "version": "1.19.0",
   "file": "update.gz",
-  "sha256": "338c0b86f5968bc643ce70908eb638352e1034d388daf4ccadd0842d17d6ac76",
+  "sha256": "c7791d4d969f574f934b2d518d5346e1048b6bd314bd257a57b853cfa632962d",
   "notes": "Botoes do cartao redesenhados",
   "minShell": 1
 }
