@@ -1,7 +1,7 @@
 {
-  "version": "1.26.0",
+  "version": "1.27.0",
   "file": "update.gz",
-  "sha256": "40fb77c000cd70a7c6284d6505c7022174582bd1096557c159a37a8ce58a12f8",
-  "notes": "Listas tematicas sorteadas",
+  "sha256": "5407c741173bab177d566bf2a6564504ffb26667408c920da154daa932a75c44",
+  "notes": "14 listas tematicas com logos",
   "minShell": 1
 }
