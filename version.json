@@ -1,7 +1,7 @@
 {
-  "version": "1.28.0",
+  "version": "1.29.0",
   "file": "update.gz",
-  "sha256": "3e3925acd1c6490cdc9de931ba239ccd22eeaa039981126758ff76fbba59baa3",
-  "notes": "Ajuste de tamanho e sincronia da legenda",
+  "sha256": "d4bcacc873ae6c3d84cafe181ffa268dfff9b59d280eea067990b92d1062f3e9",
+  "notes": "Aviso de episodio novo",
   "minShell": 1
 }
