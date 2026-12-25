@@ -1,7 +1,7 @@
 {
-  "version": "1.27.0",
+  "version": "1.28.0",
   "file": "update.gz",
-  "sha256": "5407c741173bab177d566bf2a6564504ffb26667408c920da154daa932a75c44",
-  "notes": "14 listas tematicas com logos",
+  "sha256": "3e3925acd1c6490cdc9de931ba239ccd22eeaa039981126758ff76fbba59baa3",
+  "notes": "Ajuste de tamanho e sincronia da legenda",
   "minShell": 1
 }
