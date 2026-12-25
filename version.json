@@ -1,7 +1,7 @@
 {
-  "version": "1.29.0",
+  "version": "1.30.0",
   "file": "update.gz",
-  "sha256": "d4bcacc873ae6c3d84cafe181ffa268dfff9b59d280eea067990b92d1062f3e9",
-  "notes": "Aviso de episodio novo",
+  "sha256": "9c32866d0c5787a01d950693a70b8e4369946adfcdc6d0642c38ccc954101f9c",
+  "notes": "Nao pula episodio com fonte ruim",
   "minShell": 1
 }
