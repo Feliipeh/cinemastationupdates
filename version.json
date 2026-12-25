@@ -1,7 +1,7 @@
 {
-  "version": "1.24.0",
+  "version": "1.25.0",
   "file": "update.gz",
-  "sha256": "9fca8fdf68d84bcf99c480c5bc69ffe6bb5fde3e8a96b4adcb758955fa2be854",
-  "notes": "Cartoes mais limpos, logo do filme e player organizado",
+  "sha256": "7cc1226de5683d862669dc70b05e32071ed6ab955b5d3e74a2427d8669ce3385",
+  "notes": "Continuar assistindo e proximo episodio numa fileira so",
   "minShell": 1
 }
