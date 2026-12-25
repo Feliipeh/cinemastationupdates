@@ -1,7 +1,7 @@
 {
-  "version": "1.25.0",
+  "version": "1.26.0",
   "file": "update.gz",
-  "sha256": "7cc1226de5683d862669dc70b05e32071ed6ab955b5d3e74a2427d8669ce3385",
-  "notes": "Continuar assistindo e proximo episodio numa fileira so",
+  "sha256": "40fb77c000cd70a7c6284d6505c7022174582bd1096557c159a37a8ce58a12f8",
+  "notes": "Listas tematicas sorteadas",
   "minShell": 1
 }
