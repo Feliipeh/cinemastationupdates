@@ -1,7 +1,7 @@
 {
-  "version": "1.44.0",
+  "version": "1.45.0",
   "file": "update.gz",
-  "sha256": "b481cf419dc373efc05f9643660479b4d68fa325622d743432f33227a7a0b6f8",
-  "notes": "Painel do player reorganizado em abas",
+  "sha256": "a2f1bb55b62a2c04ad736b0bfd8edc11945ba7699d62eaf29f8e85ae4aa91267",
+  "notes": "Fonte inválida não marca mais o título como assistido",
   "minShell": 1
 }
