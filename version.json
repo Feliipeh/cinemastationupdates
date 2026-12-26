@@ -1,7 +1,7 @@
 {
-  "version": "1.51.0",
+  "version": "1.52.0",
   "file": "update.gz",
-  "sha256": "e9cd7eab8e50fad6c52d7ce9b8de802e27443b084698d542eb3c7bbfc7a8b5a8",
-  "notes": "Busca de pessoas aceita sobrenome e erro de digitação",
+  "sha256": "19673afe5fa95f1d847b01fcaba727a3a9f9decef9b6df192775777654a2f6ee",
+  "notes": "Escolha 4K ou Full HD e início mais rápido",
   "minShell": 1
 }
