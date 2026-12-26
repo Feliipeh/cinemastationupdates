@@ -1,7 +1,7 @@
 {
-  "version": "1.37.0",
+  "version": "1.38.0",
   "file": "update.gz",
-  "sha256": "79bd802989707321c6268b5eeef860580349aa8ebcaff86bb4117c0a6e21f6f3",
-  "notes": "Sala com o player novo",
+  "sha256": "4cdc904ab519d79686b356bf895af19e729af6fdba64ea06dd08a966a4126e38",
+  "notes": "Fontes dubladas primeiro e identificadas no player",
   "minShell": 1
 }
