@@ -1,7 +1,7 @@
 {
-  "version": "1.43.0",
+  "version": "1.44.0",
   "file": "update.gz",
-  "sha256": "f261e5d24348599f3a4c2ba963ba8d532646be4bcdc13a420a30317ecd4a1b84",
-  "notes": "Recomendações sem produções indianas e turcas para quem não assiste",
+  "sha256": "b481cf419dc373efc05f9643660479b4d68fa325622d743432f33227a7a0b6f8",
+  "notes": "Painel do player reorganizado em abas",
   "minShell": 1
 }
