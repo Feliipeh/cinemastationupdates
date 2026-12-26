@@ -1,7 +1,7 @@
 {
-  "version": "1.35.0",
+  "version": "1.36.0",
   "file": "update.gz",
-  "sha256": "8a32d2ecc5fb96152803e91f2c45ebab959331faee6f3a75f613d976782dc845",
-  "notes": "Botao Filtrar",
+  "sha256": "d897f928fc5314aee79420a39dc9d3f1de438490d5c40205d4ba84cda60e8f38",
+  "notes": "Cobre a tela do Stremio ao abrir",
   "minShell": 1
 }
