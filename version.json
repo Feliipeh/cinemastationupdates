@@ -1,7 +1,7 @@
 {
-  "version": "1.45.0",
+  "version": "1.46.0",
   "file": "update.gz",
-  "sha256": "a2f1bb55b62a2c04ad736b0bfd8edc11945ba7699d62eaf29f8e85ae4aa91267",
-  "notes": "Fonte inválida não marca mais o título como assistido",
+  "sha256": "4ee362111e9fd979f44e5417fa6b520eb409f70c3ea887429894ef9507f184d5",
+  "notes": "Fonte que falha não encerra mais o filme como assistido",
   "minShell": 1
 }
