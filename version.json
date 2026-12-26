@@ -1,7 +1,7 @@
 {
-  "version": "1.40.0",
+  "version": "1.41.0",
   "file": "update.gz",
-  "sha256": "583dba8e92e76d3b766e4770cc4a1628c0f16b3d9daeaec61b7686524ae2748c",
-  "notes": "Animes na busca com IA e filtro por categoria na aba Animes",
+  "sha256": "9106f1d98736f74b558cd0178dfa28297c8401af74bd60a32d575aad5f4dc38a",
+  "notes": "Correções na sala de cinema; animes na IA e filtro de categorias",
   "minShell": 1
 }
