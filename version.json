@@ -1,7 +1,7 @@
 {
-  "version": "1.41.0",
+  "version": "1.42.0",
   "file": "update.gz",
-  "sha256": "9106f1d98736f74b558cd0178dfa28297c8401af74bd60a32d575aad5f4dc38a",
-  "notes": "Correções na sala de cinema; animes na IA e filtro de categorias",
+  "sha256": "3e13e9521ba50fd96c43d4d16ace5101c5a6e2fad18f2930fdc12c59dd2e3402",
+  "notes": "Fontes do Torrentio no automático, troca quando trava; sala de cinema e animes",
   "minShell": 1
 }
