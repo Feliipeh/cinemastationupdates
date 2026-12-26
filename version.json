@@ -1,7 +1,7 @@
 {
-  "version": "1.32.0",
+  "version": "1.33.0",
   "file": "update.gz",
-  "sha256": "69991c1355f872fab6857a4b604ddbeede336df1eff0a84f9fac3a9bdf425b39",
-  "notes": "Interface nova",
+  "sha256": "26bb9ce3465745556c6d92936b5d302b2890866ec91250422dfdf5b03ae375fa",
+  "notes": "Filtro por categoria",
   "minShell": 1
 }
