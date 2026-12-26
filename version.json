@@ -1,7 +1,7 @@
 {
-  "version": "1.36.0",
+  "version": "1.37.0",
   "file": "update.gz",
-  "sha256": "d897f928fc5314aee79420a39dc9d3f1de438490d5c40205d4ba84cda60e8f38",
-  "notes": "Cobre a tela do Stremio ao abrir",
+  "sha256": "79bd802989707321c6268b5eeef860580349aa8ebcaff86bb4117c0a6e21f6f3",
+  "notes": "Sala com o player novo",
   "minShell": 1
 }
