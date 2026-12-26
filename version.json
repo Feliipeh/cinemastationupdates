@@ -1,7 +1,7 @@
 {
-  "version": "1.31.0",
+  "version": "1.32.0",
   "file": "update.gz",
-  "sha256": "f0f866757be06f7a51aaf8da4c22d4cb19253f02bae7761a2001cfa72eebf7d2",
-  "notes": "4K como primeira tentativa",
+  "sha256": "69991c1355f872fab6857a4b604ddbeede336df1eff0a84f9fac3a9bdf425b39",
+  "notes": "Interface nova",
   "minShell": 1
 }
