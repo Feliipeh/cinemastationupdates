@@ -1,7 +1,7 @@
 {
-  "version": "1.38.0",
+  "version": "1.40.0",
   "file": "update.gz",
-  "sha256": "4cdc904ab519d79686b356bf895af19e729af6fdba64ea06dd08a966a4126e38",
-  "notes": "Fontes dubladas primeiro e identificadas no player",
+  "sha256": "583dba8e92e76d3b766e4770cc4a1628c0f16b3d9daeaec61b7686524ae2748c",
+  "notes": "Animes na busca com IA e filtro por categoria na aba Animes",
   "minShell": 1
 }
