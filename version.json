@@ -1,7 +1,7 @@
 {
-  "version": "1.47.0",
+  "version": "1.48.0",
   "file": "update.gz",
-  "sha256": "ee7e05d921f3bc02f541e729e0d2c07bf026a792af519afd25acd967dddbc922",
-  "notes": "Busca e IA juntas na mesma barra",
+  "sha256": "4a3a29970dea7cfbac922fd8298f83d60fab3445f7de27998f3e66d1381fd861",
+  "notes": "Corrige episódios já lançados que apareciam como Em breve (One Piece)",
   "minShell": 1
 }
