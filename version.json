@@ -1,7 +1,7 @@
 {
-  "version": "1.46.0",
+  "version": "1.47.0",
   "file": "update.gz",
-  "sha256": "4ee362111e9fd979f44e5417fa6b520eb409f70c3ea887429894ef9507f184d5",
-  "notes": "Fonte que falha não encerra mais o filme como assistido",
+  "sha256": "ee7e05d921f3bc02f541e729e0d2c07bf026a792af519afd25acd967dddbc922",
+  "notes": "Busca e IA juntas na mesma barra",
   "minShell": 1
 }
