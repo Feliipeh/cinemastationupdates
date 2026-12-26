@@ -1,7 +1,7 @@
 {
-  "version": "1.42.0",
+  "version": "1.43.0",
   "file": "update.gz",
-  "sha256": "3e13e9521ba50fd96c43d4d16ace5101c5a6e2fad18f2930fdc12c59dd2e3402",
-  "notes": "Fontes do Torrentio no automático, troca quando trava; sala de cinema e animes",
+  "sha256": "f261e5d24348599f3a4c2ba963ba8d532646be4bcdc13a420a30317ecd4a1b84",
+  "notes": "Recomendações sem produções indianas e turcas para quem não assiste",
   "minShell": 1
 }
