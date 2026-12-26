@@ -1,7 +1,7 @@
 {
-  "version": "1.33.0",
+  "version": "1.34.0",
   "file": "update.gz",
-  "sha256": "26bb9ce3465745556c6d92936b5d302b2890866ec91250422dfdf5b03ae375fa",
-  "notes": "Filtro por categoria",
+  "sha256": "6390c6d1246a81b2ad86fa1e8b091a46f4e5ff164d599d7382c954ae312037d8",
+  "notes": "Corrige tela vazia",
   "minShell": 1
 }
