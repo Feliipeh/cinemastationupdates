@@ -1,7 +1,7 @@
 {
-  "version": "1.48.0",
+  "version": "1.49.0",
   "file": "update.gz",
-  "sha256": "4a3a29970dea7cfbac922fd8298f83d60fab3445f7de27998f3e66d1381fd861",
-  "notes": "Corrige episódios já lançados que apareciam como Em breve (One Piece)",
+  "sha256": "9a323c59451cda34afe3c42afc94535db01894ee79df1a4d96d71746c31706e3",
+  "notes": "Fontes certas em séries longas divididas de outro jeito no Stremio",
   "minShell": 1
 }
