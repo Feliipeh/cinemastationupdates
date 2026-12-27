@@ -1,7 +1,7 @@
 {
-  "version": "1.64.0",
+  "version": "1.65.0",
   "file": "update.gz",
-  "sha256": "04eadbb3d9da29f8d938e12ae2cf2de3a6bef4e6de0b6f19a201130388beddcc",
-  "notes": "Selo NOVO na capa de séries e animes com episódio novo",
+  "sha256": "e3edfa23e16650b1d839c2426506a9175b17ce4178302c3251b76c405a5b6d3e",
+  "notes": "Nova aba Em breve: estreias de filmes, séries e animes",
   "minShell": 1
 }
