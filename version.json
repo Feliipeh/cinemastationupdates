@@ -1,7 +1,7 @@
 {
-  "version": "1.53.0",
+  "version": "1.54.0",
   "file": "update.gz",
-  "sha256": "d7d7a1b9305f69613e5b8ef5da4544edbadc1141335efe0dc3709af145abd9fd",
-  "notes": "Dublado conferido de verdade e todos os addons na lista",
+  "sha256": "04f352c4a099bea12567d0a54b996a89bd711125b3401a2a86ec60a151fef0ad",
+  "notes": "Link direto primeiro, torrent de reserva",
   "minShell": 1
 }
