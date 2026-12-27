@@ -1,7 +1,7 @@
 {
-  "version": "1.59.0",
+  "version": "1.60.0",
   "file": "update.gz",
-  "sha256": "270eb33aaa12302d1fe0a49016fbe6388453d584c3cf17a3c5b4e0b8557f7474",
-  "notes": "Player abre na frente da tela",
+  "sha256": "f77d61e583416e4b9cef0336c988d4b7694afff26a147d8f4a33f215bc65e082",
+  "notes": "Ícone do CinemaStation",
   "minShell": 1
 }
