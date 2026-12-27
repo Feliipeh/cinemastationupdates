@@ -1,7 +1,7 @@
 {
-  "version": "1.62.0",
+  "version": "1.63.0",
   "file": "update.gz",
-  "sha256": "83ce2946784c7de089f1cc74a22426ec3fb808b83fd34d3cb60e38123a2e8f58",
-  "notes": "Ícone ao fixar na barra de tarefas",
+  "sha256": "643f4c9041e9016105a042d1d041cb5da34b688c0427a25ad390b0229a2da96b",
+  "notes": "Próximo episódio começa pela fonte que funcionou",
   "minShell": 1
 }
