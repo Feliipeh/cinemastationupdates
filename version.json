@@ -1,7 +1,7 @@
 {
-  "version": "1.56.0",
+  "version": "1.57.0",
   "file": "update.gz",
-  "sha256": "f99185594fd66c5ac6435b8892aa7657ece036188997e7d03b2a9b4cd1b1fd61",
-  "notes": "Lembra a fonte que funcionou em cada série",
+  "sha256": "9bb5b9700ee28d7cc3227c5df80cddcd6634518285b673fe23dc86b153b7d872",
+  "notes": "Player novo",
   "minShell": 1
 }
