@@ -1,7 +1,7 @@
 {
-  "version": "1.55.0",
+  "version": "1.56.0",
   "file": "update.gz",
-  "sha256": "5cf06fdcbac40a4680feedb839ef0f063313a1c97067e5012562ab87c292c1c7",
-  "notes": "1080p sempre antes de 720p",
+  "sha256": "f99185594fd66c5ac6435b8892aa7657ece036188997e7d03b2a9b4cd1b1fd61",
+  "notes": "Lembra a fonte que funcionou em cada série",
   "minShell": 1
 }
