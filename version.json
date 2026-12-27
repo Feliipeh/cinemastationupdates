@@ -1,7 +1,7 @@
 {
-  "version": "1.65.0",
+  "version": "1.66.0",
   "file": "update.gz",
-  "sha256": "e3edfa23e16650b1d839c2426506a9175b17ce4178302c3251b76c405a5b6d3e",
-  "notes": "Nova aba Em breve: estreias de filmes, séries e animes",
+  "sha256": "56a4e37c0d8a22831e6932d0751ee891cd52175472d16b91bbea42d161ac8b31",
+  "notes": "Menu Imagem: corrigir imagem espremida",
   "minShell": 1
 }
