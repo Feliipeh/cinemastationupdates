@@ -1,7 +1,7 @@
 {
-  "version": "1.57.0",
+  "version": "1.58.0",
   "file": "update.gz",
-  "sha256": "9bb5b9700ee28d7cc3227c5df80cddcd6634518285b673fe23dc86b153b7d872",
-  "notes": "Player novo",
+  "sha256": "22170c6b84178d970a716d3595c7eb127c48521265ce96d405fa8322ccb017af",
+  "notes": "Filmes lembram a fonte que funcionou",
   "minShell": 1
 }
