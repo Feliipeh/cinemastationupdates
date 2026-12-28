@@ -1,7 +1,7 @@
 {
-  "version": "1.67.0",
+  "version": "1.68.0",
   "file": "update.gz",
-  "sha256": "0ace566fd02760abf543f757d8a75509c9d6870ee6cf4e5743005e40ae10629b",
-  "notes": "Sala de cinema: roleta e match de filmes",
+  "sha256": "e6629f7eb0b664403677d317f7479c4a3bde61c0fc979d8d915a8cc578db244c",
+  "notes": "Filme terminado vira ingresso e assistido; sala não interfere mais no final; assistido sai do Continuar",
   "minShell": 1
 }
