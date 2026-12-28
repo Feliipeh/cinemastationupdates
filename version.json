@@ -1,7 +1,7 @@
 {
-  "version": "1.71.0",
+  "version": "1.72.0",
   "file": "update.gz",
-  "sha256": "b7e780af95f133df2f4121a25517fb3106055572352bb42ccc96a2d866866147",
-  "notes": "Listas próprias no sorteio e Match; visual novo; avançar até o final não reabre mais o filme; terminado vira ingresso e assistido; assistido sai do Continuar",
+  "sha256": "efb38f5b6d9c21231ab45a7065f63409952662c48655b8b16fee2443eee2279f",
+  "notes": "Sala sem pulos falsos; listas próprias no sorteio e Match; visual novo; avançar até o final não reabre mais o filme; terminado vira ingresso e assistido; assistido sai do Continuar",
   "minShell": 1
 }
