@@ -1,7 +1,7 @@
 {
-  "version": "1.66.0",
+  "version": "1.67.0",
   "file": "update.gz",
-  "sha256": "56a4e37c0d8a22831e6932d0751ee891cd52175472d16b91bbea42d161ac8b31",
-  "notes": "Menu Imagem: corrigir imagem espremida",
+  "sha256": "0ace566fd02760abf543f757d8a75509c9d6870ee6cf4e5743005e40ae10629b",
+  "notes": "Sala de cinema: roleta e match de filmes",
   "minShell": 1
 }
