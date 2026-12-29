@@ -1,7 +1,7 @@
 {
-  "version": "1.76.0",
+  "version": "1.77.0",
   "file": "update.gz",
-  "sha256": "e4415e0561f8651820a2d339a1e2e549f95a47a4e7c23565f3eb6d8fd1a916d2",
-  "notes": "Roleta e match completam 10 filmes mesmo para quem já viu muitos",
+  "sha256": "cf06ff911f260d642676b7e50a2c93a1084ade9fb7cae0ec96a970e5c44563a1",
+  "notes": "Botão para pular e girar de novo na roleta e refazer o match",
   "minShell": 1
 }
