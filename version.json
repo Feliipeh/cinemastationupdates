@@ -1,7 +1,7 @@
 {
-  "version": "1.75.0",
+  "version": "1.76.0",
   "file": "update.gz",
-  "sha256": "8893c96b868ad0c41ecbdd4cf6901d6a9dd7905c9a457e136c12215a6d1d1a23",
-  "notes": "Roleta e match da sala com visual novo e opções por gênero",
+  "sha256": "e4415e0561f8651820a2d339a1e2e549f95a47a4e7c23565f3eb6d8fd1a916d2",
+  "notes": "Roleta e match completam 10 filmes mesmo para quem já viu muitos",
   "minShell": 1
 }
