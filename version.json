@@ -1,7 +1,7 @@
 {
-  "version": "1.74.0",
+  "version": "1.75.0",
   "file": "update.gz",
-  "sha256": "2703e4b429a996b4e6abc9ac3666efbf45235695e37735e4be701cff6fa62d6e",
-  "notes": "Calendário temático no início; sai as fileiras só de gênero do início",
+  "sha256": "8893c96b868ad0c41ecbdd4cf6901d6a9dd7905c9a457e136c12215a6d1d1a23",
+  "notes": "Roleta e match da sala com visual novo e opções por gênero",
   "minShell": 1
 }
