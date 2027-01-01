@@ -1,7 +1,7 @@
 {
-  "version": "1.77.0",
+  "version": "1.78.0",
   "file": "update.gz",
-  "sha256": "cf06ff911f260d642676b7e50a2c93a1084ade9fb7cae0ec96a970e5c44563a1",
-  "notes": "Botão para pular e girar de novo na roleta e refazer o match",
+  "sha256": "9e54133679ad174ac97bf9e7ea0144526eef0aebbe94b526e604a1de62dec63f",
+  "notes": "Nova aba TV ao vivo: canais de listas públicas, com troca automática de fonte",
   "minShell": 1
 }
