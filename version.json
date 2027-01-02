@@ -1,7 +1,7 @@
 {
-  "version": "1.85.0",
+  "version": "1.86.0",
   "file": "update.gz",
-  "sha256": "cb84ff0cc4616c8b83975579bd06b1243903f7f2b011aa7e08e8538dcd2f522e",
-  "notes": "Listas de premiados e filme ruim na roleta e no match",
+  "sha256": "5667bf223283300a45edcbd74109211dfef9ac84a0f4c66432920997b8db33c8",
+  "notes": "Conserta o layout das janelas",
   "minShell": 1
 }
