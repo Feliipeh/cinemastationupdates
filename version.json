@@ -1,7 +1,7 @@
 {
-  "version": "1.82.0",
+  "version": "1.84.0",
   "file": "update.gz",
-  "sha256": "53c33db7a430f517546ffe49110db306f837389dfe9b227d443eb7b510fce66e",
-  "notes": "Trilha sonora com capa do álbum",
+  "sha256": "99cc06ff2b25106bc130d4d16057d1a4992078b381f6639c6dbafda8eca563ed",
+  "notes": "Sem editor de capa e sem TV ao vivo",
   "minShell": 1
 }
