@@ -1,7 +1,7 @@
 {
-  "version": "1.84.0",
+  "version": "1.85.0",
   "file": "update.gz",
-  "sha256": "99cc06ff2b25106bc130d4d16057d1a4992078b381f6639c6dbafda8eca563ed",
-  "notes": "Sem editor de capa e sem TV ao vivo",
+  "sha256": "cb84ff0cc4616c8b83975579bd06b1243903f7f2b011aa7e08e8538dcd2f522e",
+  "notes": "Listas de premiados e filme ruim na roleta e no match",
   "minShell": 1
 }
