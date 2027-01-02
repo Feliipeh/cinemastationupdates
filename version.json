@@ -1,7 +1,7 @@
 {
-  "version": "1.79.0",
+  "version": "1.82.0",
   "file": "update.gz",
-  "sha256": "0770d35e0b09a9880bdc52460523d63874f4a69c3d2d059571cf83d7a9b60932",
-  "notes": "Sincronizar legenda sozinho, no menu de legendas",
+  "sha256": "53c33db7a430f517546ffe49110db306f837389dfe9b227d443eb7b510fce66e",
+  "notes": "Trilha sonora com capa do álbum",
   "minShell": 1
 }
